@@ -1,0 +1,12 @@
+{
+  "format": "traces-versions",
+  "version": 1,
+  "plugins": {
+    "traces-radar": {
+      "latest": "1.0.0",
+      "notes": "First release",
+      "notesUrl": "https://nachtbraker.music/traces/radar/",
+      "downloadUrl": "https://nachtbraker.music/traces/radar/"
+    }
+  }
+}
